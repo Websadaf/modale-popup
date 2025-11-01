@@ -1,0 +1,134 @@
+.btn{
+    display: flex;
+ 
+padding: 12px;
+border: none;
+color: #eee;
+font-family: fantasy;
+font-size: 16px;
+background-color: blue;
+border-radius: 5px;
+
+    
+}
+.btn:hover{
+    background-color: rgb(84, 84, 243);
+}
+    
+    
+
+.pop{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #8b8b8b;
+    height:100vh;
+width: 100%;
+    
+    
+}
+.up{
+    display: flex;
+    height: 350px;
+    border-radius: 10%;
+    align-items: center;
+    box-shadow: 5px 5px 5px  white;
+    background-color: white;
+    margin-bottom: 20px;
+}
+.up button{
+    
+    /* justify-content: end; */
+    border:none;
+background-color:white;
+color: rgb(46, 44, 44);
+    position: absolute;
+    right: 400px;
+    top: 166px;
+}
+
+.btn{
+    display: flex;
+    gap: 35px;
+    position: relative;
+}
+button{
+    display: flex;
+    background-color: blue;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    color: #eee;
+    
+  
+
+}
+
+.icon{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+
+
+
+
+.sign{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 15px;
+   
+gap: 10px;
+    
+}
+
+.sign input{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 20px;
+    border-radius: 22px;
+     height: 30px;
+     width: 250px;
+   }  
+.sign h1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 20px;
+    border-radius: 22px;
+     height: 30px;
+     width: 250px;
+}
+
+
+
+
+
+.btn :hover{
+    background-color: rgb(103, 103, 250);
+}
+.buttons{
+    
+    
+
+position: absolute;
+bottom: 0;
+width: 285px;
+border-radius: 25px;
+align-items: center;
+justify-content: center;
+font-size: 16px;
+height: 30px;
+
+}
+.buttons:hover{
+    background-color: rgb(139, 139, 241);
+}
+
+
+
+
+
+
